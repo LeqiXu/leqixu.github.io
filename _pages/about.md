@@ -17,13 +17,13 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Postdoctoral Scholar in Genetics at Stanford University, advised by [Prof. Jonathan Pritchard](https://web.stanford.edu/group/pritchardlab/home.html), and I will join the Hong Kong University of Science and Technology (HKUST) as a Tenure-Track Assistant Professor in the Department of Mathematics in January 2027. Previously, I completed my Ph.D. in Biostatistics at Yale University, advised by [Prof. Hongyu Zhao](https://zhaocenter.org).
+I am a Postdoctoral Scholar in Genetics at Stanford University, advised by [Prof. Jonathan Pritchard](https://web.stanford.edu/group/pritchardlab/home.html), and I will join the Hong Kong University of Science and Technology as a Tenure-Track Assistant Professor in Mathematics in January 2027. Previously, I completed my Ph.D. in Biostatistics at Yale University, advised by [Prof. Hongyu Zhao](https://zhaocenter.org).
 
 The central theme of my research is to develop novel statistical and AI methods that integrate genetics, single-cell, and electronic health records data to understand the biological mechanisms and clinical pathways underlying complex traits and diseases. By bridging these complementary data sources, I aim to enable new scientific discoveries and to enhance disease prediction, risk stratification, and personalized healthcare.
 
 # 💼 Employment
 
-- Tenure-Track Assistant Professor, Department of Mathematics, Hong Kong University of Science and Technology (HKUST) (January 2027 – ).
+- Tenure-Track Assistant Professor in Mathematics, Hong Kong University of Science and Technology (January 2027 – ).
 - Postdoctoral Scholar in Genetics, Stanford University (July 2026 – December 2026).
   
 # 📖 Education
