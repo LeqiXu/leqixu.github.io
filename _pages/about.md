@@ -23,7 +23,7 @@ The central theme of my research is to develop novel statistical and AI methods 
 
 # 💼 Employment
 
-- Tenure-Track Assistant Professor in Mathematics, Hong Kong University of Science and Technology (January 2027 – ).
+- Assistant Professor in Mathematics, Hong Kong University of Science and Technology (January 2027 – ).
 - Postdoctoral Scholar in Genetics, Stanford University (July 2026 – December 2026).
   
 # 📖 Education
