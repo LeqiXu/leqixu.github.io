@@ -13,13 +13,9 @@ author_profile: true
 
 <div class="lab-member">
   <h4>Leqi Xu</h4>
-  <h5>Employment</h5>
   <ul>
     <li>Assistant Professor in Mathematics, Hong Kong University of Science and Technology (January 2027 –).</li>
     <li>Postdoctoral Scholar in Genetics, Stanford University (July 2026 – December 2026).</li>
-  </ul>
-  <h5>Education</h5>
-  <ul>
     <li>Ph.D. in Biostatistics, Yale University (September 2021 – May 2026), dissertation awarded with distinction.</li>
     <li>B.S. in Statistics, Fudan University (September 2017 – June 2021).</li>
   </ul>
@@ -29,7 +25,6 @@ author_profile: true
 
 <div class="lab-member">
   <h4>Linyi Hong <span class="lab-member__dates">(March 2026 – Present)</span></h4>
-  <h5>Education</h5>
   <ul>
     <li>B.S. in Mathematics and Applied Mathematics, Fudan University (September 2023 – expected June 2027).</li>
   </ul>
@@ -37,7 +32,6 @@ author_profile: true
 
 <div class="lab-member">
   <h4>Qingrui Lin <span class="lab-member__dates">(August 2026 – Present)</span></h4>
-  <h5>Education</h5>
   <ul>
     <li>B.Agr. in Animal Science, Zhejiang University (September 2023 – expected June 2027).</li>
   </ul>
