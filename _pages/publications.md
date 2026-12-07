@@ -17,10 +17,19 @@ author_profile: true
 - Liu, T., Wang, A. X., Panescu, A., Chen, L. X., Long, W., Wei, X., Jing, Y., Zeng, Z., Chen, J., Jiang, S., Wang, Z., Gu, S., Chen, S., Hu, X., Shao, H., **Xu, L.**, et al. (2026)<br>
   Benchmarking AI Agents for Addressing Scientific Challenges Across Scales.<br>
   *arXiv* [[preprint](https://arxiv.org/abs/2606.12736)]
+- Zheng, W., Liu, T., **Xu, L.**, Xie, Y., Jing, Y., Shao, H., Zhao, H. (2026)<br>
+  EA-PheWAS: Integrating Phenotype Embeddings with PheWAS for Enhanced Gene-Phenotype Discovery.<br>
+  *bioRxiv* [[preprint](https://doi.org/10.64898/2026.04.21.720031)]
+- Markov, Y., Priyanka, A., **Xu, L.**, et al. (2025)<br>
+  Beyond the Genotype: A Multi-Omic Analysis of APOEe4’s Role in Alzheimer’s Disease.<br>
+  *bioRxiv* [[preprint](https://doi.org/10.1101/2025.10.16.682426)]
 
 ## Selected Publications
 
 ### 2026
+- Lin, C.<sup>∗</sup>, Shen, J.<sup>∗</sup>, Sun, J.<sup>∗</sup>, Xie, Y., **Xu, L.**, Lin, Y., Hu, J., Zhao, H. (2026)<br>
+  Identifying genetic regulations on immune cell type proportions and their impacts on autoimmune diseases.<br>
+  *PLOS Genetics* [[paper](https://doi.org/10.1371/journal.pgen.1012072)]
 - Hu, J., Muheyati, M., **Xu, L.**, DeWan, A., Zhao, H. (2026)<br>
   Identifying shared polygenic risk across cancers.<br>
   *PLOS Genetics* [[paper](https://doi.org/10.1371/journal.pgen.1012308)]
