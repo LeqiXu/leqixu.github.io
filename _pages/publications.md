@@ -1,11 +1,11 @@
 ---
 permalink: /publications/
-title: "Selected Preprints & Publications"
+title: "Selected Preprints and Publications"
 excerpt: ""
 author_profile: true
 ---
 
-# Selected Preprints & Publications
+# Selected Preprints and Publications
 
 (<sup>∗</sup> indicates co-first authorship; # indicates my corresponding authorship)
 

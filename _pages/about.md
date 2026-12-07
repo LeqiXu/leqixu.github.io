@@ -35,4 +35,4 @@ When possible, I prefer to begin with a research collaboration lasting one or tw
 
 I care deeply about mentoring and want to give each student thoughtful, sustained support. The guidance I received from my own advisors has shaped my research and career, and I hope to offer that same care and encouragement to the people I work with.
 
-<p class="lab-page-links"><a href="/team/" target="_self">Meet the team</a><a href="/publications/" target="_self">Selected preprints &amp; publications</a></p>
+<p class="lab-page-links"><a href="/team/" target="_self">Meet the team</a><a href="/publications/" target="_self">Selected preprints and publications</a></p>
