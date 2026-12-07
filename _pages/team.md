@@ -28,8 +28,7 @@ author_profile: true
 ### Undergraduate Students
 
 <div class="lab-member">
-  <h4>Linyi Hong</h4>
-  <p class="lab-member__role">March 2026 – Present</p>
+  <h4>Linyi Hong <span class="lab-member__dates">(March 2026 – Present)</span></h4>
   <h5>Education</h5>
   <ul>
     <li>B.S. in Mathematics and Applied Mathematics, Fudan University (September 2023 – expected June 2027).</li>
@@ -37,8 +36,7 @@ author_profile: true
 </div>
 
 <div class="lab-member">
-  <h4>Qingrui Lin</h4>
-  <p class="lab-member__role">August 2026 – Present</p>
+  <h4>Qingrui Lin <span class="lab-member__dates">(August 2026 – Present)</span></h4>
   <h5>Education</h5>
   <ul>
     <li>B.Agr. in Animal Science, Zhejiang University (September 2023 – expected June 2027).</li>

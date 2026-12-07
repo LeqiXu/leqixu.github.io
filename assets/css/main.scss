@@ -54,13 +54,15 @@
     margin: 1em 0 1.25em;
 }
 
-.lab-member__role {
+.lab-member__dates {
     color: $gray;
-    margin-bottom: 1em !important;
+    font-size: .8em;
+    font-weight: normal;
+    white-space: nowrap;
 }
 
 .lab-member h5 {
-    margin: 0 0 .5em;
+    margin: .9em 0 .5em;
 }
 
 .lab-member ul + h5 {
