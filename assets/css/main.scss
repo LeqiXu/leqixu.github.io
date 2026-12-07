@@ -59,14 +59,12 @@
     margin-bottom: 1em !important;
 }
 
-.lab-member__columns {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 1em 1.5em;
-}
-
 .lab-member h5 {
     margin: 0 0 .5em;
+}
+
+.lab-member ul + h5 {
+    margin-top: 1.25em;
 }
 
 .lab-member ul {
