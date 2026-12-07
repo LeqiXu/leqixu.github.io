@@ -14,22 +14,14 @@ I am a Postdoctoral Scholar in Genetics at Stanford University, advised by [Prof
 
 The central theme of my research is to develop novel statistical and AI methods that integrate genetics, single-cell, and electronic health records data to understand the biological mechanisms and clinical pathways underlying complex traits and diseases. By bridging these complementary data sources, I aim to enable new scientific discoveries and to enhance disease prediction, risk stratification, and personalized healthcare.
 
-## Research Areas
+## Research Interests
 
-<div class="lab-focus-grid">
-  <div class="lab-focus-item">
-    <h3>Statistical genetics</h3>
-    <p>Methods for understanding genetic contributions to complex traits and improving disease prediction.</p>
-  </div>
-  <div class="lab-focus-item">
-    <h3>Single-cell genomics</h3>
-    <p>Integrating cell-level data to study biological mechanisms underlying disease.</p>
-  </div>
-  <div class="lab-focus-item">
-    <h3>Electronic health records</h3>
-    <p>Connecting longitudinal clinical data with genetics for risk stratification and personalized healthcare.</p>
-  </div>
-</div>
+I am interested in methods that make large-scale biomedical data more useful for understanding disease and improving prediction. My current research directions include:
+
+- **Genetic risk prediction:** developing and evaluating polygenic risk scores across populations and data sources.
+- **Single-cell and spatial genomics:** using cell-type-specific and spatial information to study the mechanisms of complex traits.
+- **Integrative biomedical data analysis:** connecting GWAS, multi-omics data, and longitudinal electronic health records.
+- **AI for biology and medicine:** exploring machine learning and language-model approaches for biological and clinical data.
 
 ## Joining Us
 

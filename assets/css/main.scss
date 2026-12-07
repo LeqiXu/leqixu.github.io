@@ -40,26 +40,16 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
-.lab-focus-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 1em;
-    margin: 1.25em 0 1.5em;
-}
-
-.lab-focus-item,
 .lab-member {
     border: 1px solid $border-color;
     border-radius: 4px;
     padding: 1em 1.2em;
 }
 
-.lab-focus-item h3,
 .lab-member h4 {
     margin: 0 0 .5em;
 }
 
-.lab-focus-item p,
 .lab-member p:last-child {
     margin-bottom: 0;
 }
