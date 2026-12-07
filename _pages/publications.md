@@ -1,15 +1,15 @@
 ---
 permalink: /publications/
-title: "Selected Publications"
+title: "Selected Preprints & Publications"
 excerpt: ""
 author_profile: true
 ---
 
-# Selected Publications
+# Selected Preprints & Publications
 
 (<sup>∗</sup> indicates co-first authorship; # indicates my corresponding authorship)
 
-## **Selected Preprint**
+## Selected Preprints
 
 - Hu, J., **Xu, L.**, Liu, T., Zheng, W., Zhao, H. (2026)<br>
   Cell-type-specific polygenic risk scores reveal adipocyte-related interactions with lipids in coronary artery disease.<br>
@@ -18,7 +18,9 @@ author_profile: true
   Benchmarking AI Agents for Addressing Scientific Challenges Across Scales.<br>
   *arXiv* [[preprint](https://arxiv.org/abs/2606.12736)]
 
-## **2026**
+## Selected Publications
+
+### 2026
 - Hu, J., Muheyati, M., **Xu, L.**, DeWan, A., Zhao, H. (2026)<br>
   Identifying shared polygenic risk across cancers.<br>
   *PLOS Genetics* [[paper](https://doi.org/10.1371/journal.pgen.1012308)]
@@ -32,7 +34,7 @@ author_profile: true
   Leveraging cell-type specificity and similarity improves single-cell eQTL fine-mapping.<br>
   *Nature Communications* [[paper](https://www.nature.com/articles/s41467-026-72176-3)] [[software](https://github.com/leaffur/CASE)]
 
-## **2025**
+### 2025
 - **Xu, L.**, Zheng, W., Hu, J., Lin, Y., Zhao, J., Wang, G., Liu, T., Zhao, H. (2025)<br>
   Improving polygenic risk prediction performance through integrating electronic health records by phenotype embedding.<br>
   *The American Journal of Human Genetics* [[paper](https://www.cell.com/ajhg/fulltext/S0002-9297(25)00431-8)] [[software](https://github.com/LeqiXu/EEPRS)] [[analysis](https://github.com/LeqiXu/EEPRS_analysis)]
@@ -43,7 +45,7 @@ author_profile: true
   JointPRS: A data-adaptive framework for multi-population genetic risk prediction incorporating genetic correlation.<br>
   *Nature Communications* [[paper](https://www.nature.com/articles/s41467-025-59243-x)] [[software](https://github.com/LeqiXu/JointPRS)] [[analysis](https://github.com/LeqiXu/JointPRS_analysis)]
 
-## **2024**
+### 2024
 - Jiang, J., **Xu, L.**, Zhang, Y., Zhao, H. (2024)<br>
   The method of limits and its application to the analysis of count data in genome-wide association studies.<br>
   *Statistica Sinica* [[paper](https://www3.stat.sinica.edu.tw/statistica/fp/SS-2024-0092.html)] [[analysis](https://github.com/LeqiXu/MoL_analysis)]
