@@ -32,7 +32,7 @@ author_profile: true
   </div>
 </div>
 
-### Undergraduate Research Students
+### Undergraduate Students
 
 <div class="lab-member">
   <h4>Linyi Hong</h4>
