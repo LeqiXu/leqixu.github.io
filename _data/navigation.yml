@@ -2,5 +2,5 @@
 main:
   - title: "Team"
     url: "/team/"
-  - title: "Selected Preprints and Publications"
+  - title: "Publications"
     url: "/publications/"
