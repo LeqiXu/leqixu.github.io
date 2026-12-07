@@ -42,6 +42,6 @@ author_profile: true
   <p class="lab-member__role">August 2026 – Present</p>
   <h5>Education</h5>
   <ul>
-    <li>B.Agr. in Animal Science, Zhejiang University (August 2023 – expected July 2027).</li>
+    <li>B.Agr. in Animal Science, Zhejiang University (September 2023 – expected June 2027).</li>
   </ul>
 </div>
