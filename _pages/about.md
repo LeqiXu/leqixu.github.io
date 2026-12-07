@@ -22,4 +22,6 @@ If you are interested in working with us, please email me at [leqixu@ust.hk](mai
 
 ### For prospective Ph.D. students
 
-I encourage prospective Ph.D. students to get in touch in the spring before submitting applications that fall, so we can spend several months exploring a research project together. Eligible undergraduate students can apply to the [HKUST Mathematics Summer Research Program (2026 example)](https://www.math.hkust.edu.hk/news/events/summer_research_program_2026/HKUST-MATH-Summer_poster2026.pdf) and list me as a preferred mentor; we can continue collaborating after the program. You are also welcome to email me directly, even if you are not selected for the program. Working together early helps us assess research fit and build a strong mentoring relationship.
+I encourage prospective Ph.D. students to contact me in the spring before submitting applications that fall. This gives us several months to explore a research project together and see whether our research interests and working styles align.
+
+Eligible undergraduate students can apply to the [HKUST Mathematics Summer Research Program (2026 example)](https://www.math.hkust.edu.hk/news/events/summer_research_program_2026/HKUST-MATH-Summer_poster2026.pdf) and list me as a preferred mentor; we can continue collaborating after the program. You are also welcome to email me directly, even if you are not selected for the program.
