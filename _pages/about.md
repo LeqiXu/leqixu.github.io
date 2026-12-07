@@ -18,7 +18,7 @@ I develop novel statistical and deep learning methods to improve disease predict
 
 ## Joining Us
 
-If you are interested in working with us, please email me at [leqixu@ust.hk](mailto:leqixu@ust.hk) with your CV, transcripts, and a short paragraph about your research interests.
+If you are interested in working with us, please email me at [leqixu@ust.hk](mailto:leqixu@ust.hk) with your CV and a short paragraph about your research interests.
 
 ### For prospective Ph.D. students
 
