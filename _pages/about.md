@@ -18,8 +18,8 @@ I develop novel statistical and AI methods that integrate genetic data, single-c
 
 ## Joining Us
 
-I welcome inquiries from prospective Ph.D., M.S., and undergraduate students. If our research interests overlap, please email [leqixu@ust.hk](mailto:leqixu@ust.hk) with your CV, transcripts, and a short paragraph about what you would like to explore.
+If you are interested in joining the lab as a Ph.D., M.S., or undergraduate student, please email me at [leqixu@ust.hk](mailto:leqixu@ust.hk) with your CV, transcripts, and a short paragraph about your research interests.
 
 ### For prospective Ph.D. students
 
-I encourage you to contact me before the summer preceding your Ph.D. application so we can explore a research project together. Eligible students may consider the HKUST Mathematics Summer Research Program ([2026 announcement, for reference](https://www.math.hkust.edu.hk/news/events/summer_research_program_2026/HKUST-MATH-Summer_poster2026.pdf)). You are welcome to reach out even if you are not admitted to the program. Working together early helps us assess research fit and build a strong mentoring relationship.
+If you are considering a Ph.D. with me, I encourage you to contact me before the summer of your application year so we can explore a research project together. The HKUST Mathematics Summer Research Program offers eligible undergraduates a chance to work with a faculty mentor ([2026 announcement, for reference](https://www.math.hkust.edu.hk/news/events/summer_research_program_2026/HKUST-MATH-Summer_poster2026.pdf)). You may list me as a preferred mentor when applying. You are welcome to reach out even if you are not selected for the program; early collaboration helps us learn whether our research interests and working styles align.
