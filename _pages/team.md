@@ -37,11 +37,17 @@ author_profile: true
 <div class="lab-member">
   <h4>Linyi Hong</h4>
   <p class="lab-member__role">March 2026 – Present</p>
-  <p><strong>Education:</strong> B.S. in Mathematics and Applied Mathematics, Fudan University (September 2023 – expected June 2027).</p>
+  <h5>Education</h5>
+  <ul>
+    <li>B.S. in Mathematics and Applied Mathematics, Fudan University (September 2023 – expected June 2027).</li>
+  </ul>
 </div>
 
 <div class="lab-member">
   <h4>Qingrui Lin</h4>
   <p class="lab-member__role">August 2026 – Present</p>
-  <p><strong>Education:</strong> Bachelor of Agriculture in Animal Science, Zhejiang University (August 2023 – expected July 2027).</p>
+  <h5>Education</h5>
+  <ul>
+    <li>Bachelor of Agriculture in Animal Science, Zhejiang University (August 2023 – expected July 2027).</li>
+  </ul>
 </div>
