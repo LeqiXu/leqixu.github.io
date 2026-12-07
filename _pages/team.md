@@ -13,7 +13,6 @@ author_profile: true
 
 <div class="lab-member">
   <h4>Leqi Xu</h4>
-  <p class="lab-member__role">Principal Investigator</p>
   <h5>Employment</h5>
   <ul>
     <li>Assistant Professor in Mathematics, Hong Kong University of Science and Technology (January 2027 –).</li>
