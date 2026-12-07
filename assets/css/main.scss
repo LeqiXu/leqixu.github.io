@@ -40,12 +40,6 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
-.lab-tagline {
-    color: $gray;
-    font-size: 1.1em !important;
-    margin-bottom: 1.5em !important;
-}
-
 .lab-focus-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
