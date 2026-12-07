@@ -12,14 +12,9 @@ redirect_from:
 
 I am a Postdoctoral Scholar in Genetics at Stanford University, advised by [Prof. Jonathan Pritchard](https://web.stanford.edu/group/pritchardlab/home.html), and I will join the Hong Kong University of Science and Technology as a Tenure-Track Assistant Professor in Mathematics in January 2027. Previously, I completed my Ph.D. in Biostatistics at Yale University, advised by [Prof. Hongyu Zhao](https://zhaocenter.org).
 
-The central theme of my research is to develop novel statistical and AI methods that integrate genetics, single-cell, and electronic health records data to understand the biological mechanisms and clinical pathways underlying complex traits and diseases. By bridging these complementary data sources, I aim to enable new scientific discoveries and to enhance disease prediction, risk stratification, and personalized healthcare.
-
 ## Research Interests
 
-My research focuses on statistical methods that connect genetic data, single-cell measurements, and longitudinal electronic health records (EHRs) to understand disease and improve prediction. I am especially interested in:
-
-- **Disease risk prediction:** combining polygenic risk scores with clinical histories in EHRs to better identify individuals at risk.
-- **Disease mechanisms:** integrating genetic associations, single-cell data, and EHRs to investigate the cells and pathways involved in disease.
+I develop novel statistical and AI methods that integrate genetic data, single-cell measurements, and electronic health records (EHRs) to understand disease mechanisms and improve prediction. I am particularly interested in combining polygenic risk scores with longitudinal clinical information for disease risk prediction, and in linking genetic associations to cell-specific biology and clinical trajectories to explain how complex diseases develop.
 
 ## Joining Us
 
