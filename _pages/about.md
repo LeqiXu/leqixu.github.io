@@ -16,23 +16,15 @@ The central theme of my research is to develop novel statistical and AI methods 
 
 ## Research Interests
 
-I am interested in methods that make large-scale biomedical data more useful for understanding disease and improving prediction. My current research directions include:
+My research focuses on statistical methods that connect genetic data, single-cell measurements, and longitudinal electronic health records (EHRs) to understand disease and improve prediction. I am especially interested in:
 
-- **Genetic risk prediction:** developing and evaluating polygenic risk scores across populations and data sources.
-- **Single-cell and spatial genomics:** using cell-type-specific and spatial information to study the mechanisms of complex traits.
-- **Integrative biomedical data analysis:** connecting GWAS, multi-omics data, and longitudinal electronic health records.
-- **AI for biology and medicine:** exploring machine learning and language-model approaches for biological and clinical data.
+- **Disease risk prediction:** combining polygenic risk scores with clinical histories in EHRs to better identify individuals at risk.
+- **Disease mechanisms:** integrating genetic associations, single-cell data, and EHRs to investigate the cells and pathways involved in disease.
 
 ## Joining Us
 
-I welcome inquiries from prospective postdoctoral researchers, Ph.D. students, and undergraduate researchers interested in statistical and AI methods for genetics and health. Potential projects include genetic risk prediction, the integration of single-cell and other omics data, and the use of electronic health records to understand disease.
-
-If you are interested in working with us, please email me at [leqixu@ust.hk](mailto:leqixu@ust.hk). Include your CV and a short paragraph about your research interests and why you would like to join the lab. Students should also include their transcripts. Prospective postdoctoral researchers are welcome to share a brief description of their previous work and the questions they hope to pursue next.
+I welcome inquiries from prospective Ph.D., M.S., and undergraduate students. If our research interests overlap, please email [leqixu@ust.hk](mailto:leqixu@ust.hk) with your CV, transcripts, and a short paragraph about what you would like to explore.
 
 ### For prospective Ph.D. students
 
-When possible, I prefer to begin with a research collaboration lasting one or two semesters before making a long-term advising commitment. Working together gives both of us time to explore ideas, learn how we approach research, and decide whether the fit is right.
-
-I care deeply about mentoring and want to give each student thoughtful, sustained support. The guidance I received from my own advisors has shaped my research and career, and I hope to offer that same care and encouragement to the people I work with.
-
-<p class="lab-page-links"><a href="/team/" target="_self">Meet the team</a><a href="/publications/" target="_self">Selected preprints and publications</a></p>
+I encourage you to contact me before the summer preceding your Ph.D. application so we can explore a research project together. Eligible students may consider the HKUST Mathematics Summer Research Program ([2026 announcement, for reference](https://www.math.hkust.edu.hk/news/events/summer_research_program_2026/HKUST-MATH-Summer_poster2026.pdf)). You are welcome to reach out even if you are not admitted to the program. Working together early helps us assess research fit and build a strong mentoring relationship.
