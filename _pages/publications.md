@@ -7,7 +7,7 @@ author_profile: true
 
 # Selected Preprints and Publications
 
-(<sup>∗</sup> indicates co-first authorship; # indicates my corresponding authorship; underlined names indicate Xu Lab members, including me.)
+(<sup>∗</sup> indicates co-first authorship; # indicates my corresponding authorship; <u>name</u> indicates Xu Lab members.)
 
 ## Selected Preprints
 

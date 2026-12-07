@@ -22,4 +22,6 @@ If you are interested in working with us, please email me at [leqixu@ust.hk](mai
 
 ### For prospective Ph.D. students
 
-If you plan to submit Ph.D. applications in the fall, I encourage you to contact me in the spring of the same year so we can explore research together over the summer. Eligible undergraduates can apply to the [HKUST Mathematics Summer Research Program (2026 example)](https://www.math.hkust.edu.hk/news/events/summer_research_program_2026/HKUST-MATH-Summer_poster2026.pdf) and list me as a preferred mentor. You are also welcome to email me directly if you are not selected for the program.
+I prefer to work with prospective Ph.D. students for several months before making an advising commitment, so we can explore research together and see whether the fit is right for both of us. If you plan to submit Ph.D. applications in the fall, please contact me in the spring.
+
+Eligible undergraduate students can apply to the [HKUST Mathematics Summer Research Program (2026 example)](https://www.math.hkust.edu.hk/news/events/summer_research_program_2026/HKUST-MATH-Summer_poster2026.pdf) and list me as a preferred mentor; we can continue collaborating afterward. You are also welcome to email me directly to discuss a project, even if you are not selected for the program.
